@@ -1,6 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://serenopark.com</loc>
-  </url>
+<urlset
+    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://serenopark.com/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://serenopark.com/img/venue/entrance-daytime.jpg</image:loc>
+            <image:title>Sereno Park Entrance Archway in Hasbaya, Lebanon</image:title>
+            <image:caption>Garden entrance archway at Sereno Park outdoor event venue in Hasbaya alongside the Hasbani River</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/venue/decorated-tables.jpg</image:loc>
+            <image:title>Outdoor Wedding and Event Tables at Sereno Park Hasbaya</image:title>
+            <image:caption>Decorated celebration tables set for an outdoor event at Sereno Park in Hasbaya, Lebanon</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/venue/venue-corner-view.jpg</image:loc>
+            <image:title>Sereno Park Outdoor Event Venue View</image:title>
+            <image:caption>Corner view of Sereno Park outdoor wedding and celebration venue in Hasbaya</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/pool/pool-light-1.jpg</image:loc>
+            <image:title>Swimming Pool at Sereno Park Hasbaya</image:title>
+            <image:caption>Outdoor swimming pool surrounded by gardens at Sereno Park alongside the Hasbani River</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/pool/jacuzzi-light-inside-1.jpg</image:loc>
+            <image:title>Outdoor Jacuzzi at Sereno Park</image:title>
+            <image:caption>Relaxing outdoor jacuzzi in the pool area at Sereno Park, Hasbaya, Lebanon</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/pool/pool-dark-corner-1.jpg</image:loc>
+            <image:title>Sereno Park Swimming Pool at Night</image:title>
+            <image:caption>Illuminated swimming pool view at night at Sereno Park in Hasbaya</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/pool/waterfall-dark-1.jpg</image:loc>
+            <image:title>Poolside Waterfall at Sereno Park</image:title>
+            <image:caption>Illuminated poolside waterfall at Sereno Park in Hasbaya, Lebanon</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/park/cafe-entrance.jpg</image:loc>
+            <image:title>Sereno Park Café Entrance Archway</image:title>
+            <image:caption>Entrance archway leading to the snack café and riverside park at Sereno Park</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/park/garden-and-fountain.jpg</image:loc>
+            <image:title>Garden and Fountain at Sereno Park</image:title>
+            <image:caption>Lush garden and stone fountain inside Sereno Park in Hasbaya, Lebanon</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/park/garden-and-pool.jpg</image:loc>
+            <image:title>Gardens and Swimming Pool at Sereno Park</image:title>
+            <image:caption>View of the green gardens and swimming pool area at Sereno Park, Hasbaya</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/park/spring.jpg</image:loc>
+            <image:title>Spring Flowers at Sereno Park Hasbaya</image:title>
+            <image:caption>Blooming spring plants and greenery at Sereno Park alongside the Hasbani River</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/park/tables-near-the-river.jpg</image:loc>
+            <image:title>Picnic Tables Along the Hasbani River</image:title>
+            <image:caption>Family picnic tables set directly alongside the Hasbani River at Sereno Park</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://serenopark.com/img/park/tables-under-walnut-trees.jpg</image:loc>
+            <image:title>Shaded Picnic Tables Under Walnut Trees</image:title>
+            <image:caption>Shaded outdoor seating under walnut trees for picnics and BBQ at Sereno Park, Hasbaya</image:caption>
+        </image:image>
+    </url>
 </urlset>

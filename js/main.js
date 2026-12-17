@@ -4,53 +4,85 @@ const GALLERY_DATA = {
     venue: [
         {
             src: 'img/venue/entrance-daytime.jpg',
-            alt: 'Sereno Park entrance garden archway during the day'
+            alt: 'Garden entrance archway at Sereno Park outdoor event venue in Hasbaya, Lebanon',
+            width: 1280,
+            height: 1920
         },
         {
             src: 'img/venue/decorated-tables.jpg',
-            alt: 'Decorated tables at the venue'
+            alt: 'Decorated outdoor wedding and celebration tables at Sereno Park in Hasbaya',
+            width: 1728,
+            height: 2160
         },
         {
             src: 'img/venue/venue-corner-view.jpg',
-            alt: 'Corner view of the venue'
+            alt: 'Corner view of the outdoor event venue at Sereno Park alongside the Hasbani River',
+            width: 1920,
+            height: 1837
         }
     ],
     pool: [
         {
             src: 'img/pool/pool-light-1.jpg',
-            alt: 'Sereno Park pool sparkling in the sunlight'
+            alt: 'Outdoor swimming pool sparkling in the sunlight at Sereno Park, Hasbaya',
+            width: 1200,
+            height: 800
         },
         {
             src: 'img/pool/jacuzzi-light-inside-1.jpg',
-            alt: 'Jacuzzi at Sereno Park'
+            alt: 'Outdoor jacuzzi surrounded by gardens at Sereno Park in Hasbaya, Lebanon',
+            width: 900,
+            height: 1200
         },
         {
             src: 'img/pool/pool-dark-corner-1.jpg',
-            alt: 'Corner view of Sereno Park pool at night'
+            alt: 'Illuminated swimming pool at night at Sereno Park, Hasbaya',
+            width: 800,
+            height: 1200
         },
         {
             src: 'img/pool/waterfall-dark-1.jpg',
-            alt: 'Waterfall view at Sereno Park'
+            alt: 'Illuminated poolside waterfall at Sereno Park in Hasbaya, Lebanon',
+            width: 800,
+            height: 1200
         }
     ],
     park: [
-        { src: 'img/park/cafe-entrance.jpg', alt: 'Café entrance archway' },
+        {
+            src: 'img/park/cafe-entrance.jpg',
+            alt: 'Entrance archway to the riverside café and park at Sereno Park, Hasbaya',
+            width: 800,
+            height: 1200
+        },
         {
             src: 'img/park/garden-and-fountain.jpg',
-            alt: 'Garden fountain area'
+            alt: 'Lush garden and stone fountain inside Sereno Park in Hasbaya, Lebanon',
+            width: 800,
+            height: 1200
         },
         {
             src: 'img/park/garden-and-pool.jpg',
-            alt: 'Sereno Park next to a beautiful garden'
+            alt: 'Green gardens overlooking the swimming pool at Sereno Park, Hasbaya',
+            width: 800,
+            height: 1200
         },
-        { src: 'img/park/spring.jpg', alt: 'Spring plants and flowers' },
+        {
+            src: 'img/park/spring.jpg',
+            alt: 'Blooming spring plants and greenery at Sereno Park alongside the Hasbani River',
+            width: 2560,
+            height: 2560
+        },
         {
             src: 'img/park/tables-near-the-river.jpg',
-            alt: 'Park tables set near the Hasbani river'
+            alt: 'Family picnic tables set directly alongside the Hasbani River at Sereno Park',
+            width: 800,
+            height: 1200
         },
         {
             src: 'img/park/tables-under-walnut-trees.jpg',
-            alt: 'Park tables under the walnut trees'
+            alt: 'Shaded picnic and BBQ tables under walnut trees at Sereno Park in Hasbaya',
+            width: 800,
+            height: 1200
         }
     ]
 };
@@ -73,11 +105,13 @@ const initDynamicGalleries = () => {
 
     containers.forEach((container) => {
         const key = container.dataset.gallery;
-        const items = GALLERY_DATA[key];
 
-        if (!items?.length) return;
+        // Progressively enhance pre-rendered HTML galleries; fall back to JS rendering if empty
+        if (!container.querySelector('.gallery-track')) {
+            const items = GALLERY_DATA[key];
+            if (!items?.length) return;
 
-        container.innerHTML = `
+            container.innerHTML = `
       <div class="gallery-wrapper">
         <button class="gallery-nav-btn gallery-nav-btn--prev" aria-label="Scroll left" disabled>
           <svg aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
@@ -88,7 +122,7 @@ const initDynamicGalleries = () => {
                   (item) => `
             <div class="gallery-card">
               <div class="gallery-card__image">
-                <img src="${item.src}" alt="${item.alt}" loading="lazy" decoding="async" />
+                <img src="${item.src}" alt="${item.alt}" width="${item.width}" height="${item.height}" loading="lazy" decoding="async" />
               </div>
             </div>
           `
@@ -100,6 +134,7 @@ const initDynamicGalleries = () => {
         </button>
       </div>
     `;
+        }
 
         const track = container.querySelector('.gallery-track');
         const prevBtn = container.querySelector('.gallery-nav-btn--prev');
